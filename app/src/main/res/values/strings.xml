@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">DictionaryApp</string>
+    <string name="dictionary"> English Dictionary</string>
+    <string name="book">Book</string>
+    <string name="menu">Menu</string>
+    <string name="favorite_words">Favorite Words</string>
+    <string name="history">History</string>
+    <string name="share_app">Share App</string>
+    <string name="search">Search</string>
+    <string name="audio">Audio</string>
+    <string name="word">Word</string>
+    <string name="favorite">Favorite</string>
+    <string name="copy">Copy Text</string>
+    <string name="partOfSpeech"> Part Of Speech: </string>
+    <string name="partOfSpeech_text"> noun, verb, adjective </string>
+    <string name="definition">Definition: </string>
+    <string name="definition_text">This is a sample definition that can be multiline if it is long enough to wrap across the screen</string>
+    <string name="share">Share Text</string>
+    <string name="example">Example: </string>
+    <string name="example_text">This is an example sentence</string>
+    <string name="synonyms">Synonyms: </string>
+    <string name="synonyms_text">similar, alike, equivalent</string>
+    <string name="antonyms">Antonyms: </string>
+    <string name="antonyms_text">opposite, different, contrary</string>
+    <string name="waiting"> Waiting for word... </string>
+
+</resources>

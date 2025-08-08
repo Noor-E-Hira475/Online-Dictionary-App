@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/item_word_details_bg">
+
+    <!-- Share Icon -->
+    <ImageView
+        android:id="@+id/ivShare"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_share"
+        android:contentDescription="@string/share"
+        android:padding="4dp"
+        android:layout_gravity="end"
+        app:tint="@color/white" />
+
+    <!-- Parts of Speech Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/partOfSpeech"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="@color/white"
+        android:layout_marginTop="4dp" />
+
+    <!-- Parts of Speech Text -->
+    <TextView
+        android:id="@+id/tvPartOfSpeech"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/partOfSpeech_text"
+        android:lineSpacingExtra="2dp"
+        android:textColor="@color/white"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Definition Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/definition"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="@color/white"
+        android:layout_marginTop="4dp" />
+
+    <!-- Definition Content -->
+    <TextView
+        android:id="@+id/tvDefinition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/definition_text"
+        android:lineSpacingExtra="2dp"
+        android:textColor="@color/white"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Example Title -->
+    <TextView
+        android:id="@+id/tvExampleTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/example"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="@color/white" />
+
+    <!-- Example Content -->
+    <TextView
+        android:id="@+id/tvExample"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/example_text"
+        android:textColor="@color/white"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Synonyms Title -->
+    <TextView
+        android:id="@+id/tvSynonymsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/synonyms"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="@color/white" />
+
+    <!-- Synonyms Content -->
+    <TextView
+        android:id="@+id/tvSynonyms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/synonyms_text"
+        android:textColor="@color/white"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Antonyms Title -->
+    <TextView
+        android:id="@+id/tvAntonymsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/antonyms"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="@color/white" />
+
+    <!-- Antonyms Content -->
+    <TextView
+        android:id="@+id/tvAntonyms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/antonyms_text"
+        android:textColor="@color/white" />
+
+</LinearLayout>
